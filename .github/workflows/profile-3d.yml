@@ -17,8 +17,8 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
       - name: Commit & Push
         run: |
-          git config user.name neontree0720
-          git config user.email neontree0720@github.com
+          git config user.name Neontree0720
+          git config user.email Neontree0720@github.com
           git add -A .
           git commit -m "generated"
           git push
