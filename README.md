@@ -1,7 +1,5 @@
-## 안녕하세요!
-- 🔭 neontree0720.github.io (neontree.qaa.kr) 을 제작하고 있습니다.
-- 🌱 HTML, CSS, JavaScript 를 배우고 있습니다.
-- **엔트리 마이페이지**: playentry.org/5ff57f1e43b25a00dd7cf050?sort=created&term=all&isOpen=all
+## HELLO!!👋
+
       
       바이브 코딩도 가끔 합니다
 <!--
