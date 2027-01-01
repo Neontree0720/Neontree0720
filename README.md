@@ -1,7 +1,6 @@
 ## HELLO!!👋
 
       
-      바이브 코딩도 가끔 합니다
 <!--
 **Neontree0720/Neontree0720** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
