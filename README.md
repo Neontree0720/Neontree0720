@@ -1,4 +1,7 @@
 ## HELLO!!👋
+- Making Series of programs ⭐
+- Already made: EASY ENTRY
+- Making: Sigma browser, Lambda code editor, Epsilon minecraft client
 ![](./profile-3d-contrib/profile-green-animate.svg)
       
 <!--
